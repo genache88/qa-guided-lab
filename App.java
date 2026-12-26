@@ -1,3 +1,7 @@
-﻿"plublic class App { public void salut() { System.out.println(\Salut!\); } }"
-"new changes !!!!!!!!;"
-"new changes???;"
+﻿"public class App {
+	
+public void salut(String nume) { 
+System.out.println("Salut", " + nume + "!");
+}
+}
+
